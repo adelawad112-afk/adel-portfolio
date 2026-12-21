@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en" class="js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ADEL PORTFOLIO 2026</title>
+<meta name="claude:search" content="A dark, cinematic design portfolio for a Kuwait-based brand and web designer. Visitors scroll through wide presentation-style pages: a glitchy CRT-screen hero, an about page inside a retro TV, then logo, branding, packaging, social media and web folios, experience and a closing page. Looks like a Behance case-study deck with retro television and signal-glitch details.">
+<meta name="description" content="ADEL — Brand & Web Designer, Kuwait. Portfolio 2026.">
+<meta name="theme-color" content="#0A0A0C">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%226%22 fill=%22%230A0A0C%22/%3E%3Cpath d=%22M8 25 16 7l8 18h-5l-3-7-3 7z%22 fill=%22%23D7263D%22/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:BS;src:url(fonts/big-shoulders-display-latin-600-normal.woff2) format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:BS;src:url(fonts/big-shoulders-display-latin-900-normal.woff2) format('woff2');font-weight:900;font-display:swap}
+@font-face{font-family:PM;src:url(fonts/ibm-plex-mono-latin-400-normal.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:PM;src:url(fonts/ibm-plex-mono-latin-500-normal.woff2) format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:PA;src:url(fonts/ibm-plex-sans-arabic-arabic-300-normal.woff2) format('woff2');font-weight:300;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+200C-200E,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:PA;src:url(fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2) format('woff2');font-weight:400;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+200C-200E,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:PA;src:url(fonts/ibm-plex-sans-arabic-arabic-500-normal.woff2) format('woff2');font-weight:500;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+200C-200E,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:PA;src:url(fonts/ibm-plex-sans-arabic-arabic-600-normal.woff2) format('woff2');font-weight:600;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+200C-200E,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:PA;src:url(fonts/ibm-plex-sans-arabic-latin-300-normal.woff2) format('woff2');font-weight:300;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2190-21FF}
+@font-face{font-family:PA;src:url(fonts/ibm-plex-sans-arabic-latin-400-normal.woff2) format('woff2');font-weight:400;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2190-21FF}
+@font-face{font-family:PA;src:url(fonts/ibm-plex-sans-arabic-latin-500-normal.woff2) format('woff2');font-weight:500;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2190-21FF}
+@font-face{font-family:PA;src:url(fonts/ibm-plex-sans-arabic-latin-600-normal.woff2) format('woff2');font-weight:600;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2190-21FF}
+/* ADEL PORTFOLIO — charcoal wall, one red accent from the hoodie, cream from the cap, brass for hairlines */
+:root{color-scheme:dark;--bg:#0A0A0C;--wall:#141416;--red:#8E1B25;--glow:#D7263D;--cream:#EFE6CF;--brass:#B08D57;--line:rgba(176,141,87,.38);--d:BS,'Arial Narrow',Impact,sans-serif;--m:PM,ui-monospace,Menlo,monospace;--a:PA,'Segoe UI',Tahoma,sans-serif}
+*{box-sizing:border-box;min-width:0;margin:0}
+html{scroll-snap-type:y proximity;background:var(--bg)}
+body{background:var(--bg);color:var(--cream);font:400 16px/1.55 var(--a);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+[dir=rtl],.ar{font-family:var(--a);direction:rtl}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<!-- ============ GLOBAL CHROME: loader, grain, frame, rail ============ -->
+<style>
+.loader{position:fixed;inset:0;z-index:100;background:#050506;display:grid;grid-template-rows:1fr auto;transition:opacity .5s .1s,visibility 0s .6s}
+.loader.off{opacity:0;visibility:hidden}
+.bars{display:grid;grid-template-columns:repeat(7,1fr)}
+.bars i:nth-child(1){background:var(--cream)}.bars i:nth-child(2){background:#d9c9a3}.bars i:nth-child(3){background:var(--brass)}.bars i:nth-child(4){background:var(--glow)}.bars i:nth-child(5){background:var(--red)}.bars i:nth-child(6){background:#2b2b30}.bars i:nth-child(7){background:#0e0e10}
+.loader .bars{animation:roll .12s steps(2) infinite}
+.lbot{display:flex;justify-content:space-between;align-items:center;padding:18px 28px;font:500 12px var(--m);letter-spacing:.22em;color:var(--cream);background:#0a0a0c}
+.lbot b{color:var(--glow);font-weight:500}
+@keyframes roll{50%{transform:translateY(2px);filter:brightness(1.15)}}
+.grain{position:fixed;inset:-50%;z-index:90;pointer-events:none;background:url(assets/noise.png);opacity:.07;mix-blend-mode:overlay;animation:grain .9s steps(6) infinite}
+@keyframes grain{0%{transform:translate(0,0)}20%{transform:translate(-7%,4%)}40%{transform:translate(5%,-6%)}60%{transform:translate(-3%,8%)}80%{transform:translate(8%,2%)}100%{transform:translate(0,0)}}
+.frame{position:fixed;inset:14px;z-index:80;pointer-events:none;border:1px solid rgba(239,230,207,.13);mix-blend-mode:difference}
+.frame i{position:absolute;width:9px;height:9px;border:1px solid var(--brass);border-radius:50%;background:var(--bg)}
+.frame i:nth-child(1){left:-5px;top:-5px}.frame i:nth-child(2){right:-5px;top:-5px}.frame i:nth-child(3){left:-5px;bottom:-5px}.frame i:nth-child(4){right:-5px;bottom:-5px}
+.rail{position:fixed;right:30px;top:50%;transform:translateY(-50%);z-index:85;display:flex;flex-direction:column;align-items:flex-end;gap:12px;mix-blend-mode:difference}
+.rail::before{content:"";position:absolute;right:3px;top:-14px;bottom:-14px;width:1px;background:rgba(239,230,207,.22)}
+.rail a{display:flex;align-items:center;gap:10px;font:500 10px var(--m);letter-spacing:.14em;color:rgba(239,230,207,.45);transition:color .3s}
+.rail a::after{content:"";width:7px;height:1px;background:currentColor;transition:width .35s}
+.rail a span{opacity:0;transform:translateX(6px);transition:.3s}
+.rail a:hover span{opacity:1;transform:none}
+.rail a.on{color:#fff}.rail a.on::after{width:22px}
+@media (max-width:900px){.rail{display:none}.frame{inset:8px}}
+</style>
+<div class="loader" id="loader" aria-hidden="true"><div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="lbot"><span>ADEL — PORTFOLIO 2026</span><span><b>●</b> SIGNAL <span id="pct">00</span>%</span></div></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<nav class="rail" aria-label="Pages">
+<a href="#hero"><span>ADEL</span>01</a><a href="#about"><span>ABOUT</span>02</a><a href="#folio"><span>INDEX</span>03</a><a href="#logo"><span>LOGO</span>04</a><a href="#branding"><span>BRANDING</span>05</a><a href="#packaging"><span>PACKAGING</span>06</a><a href="#social"><span>SOCIAL</span>07</a><a href="#web"><span>WEB</span>08</a><a href="#experience"><span>EXPERIENCE</span>09</a><a href="#end"><span>END</span>10</a>
+</nav>
+
+<!-- ============ SHARED SLIDE SYSTEM ============ -->
+<style>
+.slide{position:relative;min-height:100vh;min-height:100svh;display:grid;place-items:center;overflow:hidden;scroll-snap-align:start;background:var(--sbg,var(--bg));color:var(--sfg,var(--cream))}
+.stage{position:relative;z-index:2;width:min(calc(100vw - 170px),calc((100vh - 40px) * 1.7778));aspect-ratio:16/9;container-type:inline-size}
+.in{position:absolute;inset:0;padding:3cqw 3.6cqw;display:grid;grid-template-rows:auto minmax(0,1fr);gap:2.2cqw}
+.fh{display:grid;grid-template-columns:1fr auto 1fr;align-items:end;gap:2cqw;padding-bottom:1.1cqw;border-bottom:1px solid var(--sline,var(--line))}
+.fh .n{font:600 2.9cqw/.85 var(--d);letter-spacing:.03em;text-transform:uppercase;white-space:nowrap}
+.fh .n small{font:500 .85cqw var(--m);color:var(--acc,var(--brass));letter-spacing:.12em;margin-left:.7cqw;vertical-align:top}
+.fh .a{font:400 1.25cqw var(--a);opacity:.72;direction:rtl;padding-bottom:.2cqw}
+.fh .k{justify-self:end;font:900 6.6cqw/.74 var(--d);color:transparent;-webkit-text-stroke:max(1px,.09cqw) var(--acc,var(--glow));letter-spacing:.01em}
+.fh .k.t{font:500 .9cqw var(--m);-webkit-text-stroke:0;color:var(--acc,var(--brass));letter-spacing:.2em}
+.lab{font:500 .82cqw var(--m);letter-spacing:.2em;text-transform:uppercase;color:var(--acc,var(--brass))}
+.pi{display:flex;flex-direction:column;gap:1cqw;align-self:center}
+.pi .no{font:500 .8cqw var(--m);letter-spacing:.2em;color:var(--acc,var(--brass))}
+.pi h3{font:900 4cqw/.88 var(--d);text-transform:uppercase;letter-spacing:.01em}
+.pi .ar1{font:500 1.5cqw/1.5 var(--a);direction:rtl;text-align:right}
+.pi p{font:300 1.02cqw/1.6 var(--a);opacity:.78}
+.pi .tags{font:500 .72cqw/1.9 var(--m);letter-spacing:.16em;opacity:.7;border-top:1px solid var(--sline,var(--line));padding-top:.9cqw}
+.note{font:400 .7cqw var(--m);letter-spacing:.12em;opacity:.5;text-transform:uppercase}
+.scan::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:3;background:repeating-linear-gradient(0deg,rgba(0,0,0,.22) 0 1px,transparent 1px 3px)}
+.lift{transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s,filter .5s}
+.lift:hover{transform:translateY(-.4cqw) scale(1.025);box-shadow:0 1.6cqw 3.6cqw rgba(0,0,0,.45),0 0 2.4cqw color-mix(in srgb,var(--hov,var(--glow)) 35%,transparent);z-index:5}
+/* enter animation + glitch */
+.js .rv{opacity:0;transform:translateY(1.4cqw);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i,0) * 90ms)}
+.js .on .rv{opacity:1;transform:none}
+.on .fh .n{animation:gl .5s steps(1) 1}
+@keyframes gl{0%{clip-path:inset(0 0 62% 0);transform:translateX(-.5cqw);text-shadow:.3cqw 0 var(--glow),-.3cqw 0 #3ad3e0}20%{clip-path:inset(40% 0 20% 0);transform:translateX(.6cqw)}40%{clip-path:inset(70% 0 0 0);transform:translateX(-.3cqw)}60%{clip-path:inset(10% 0 55% 0);transform:translateX(.3cqw);text-shadow:-.2cqw 0 var(--glow),.2cqw 0 #3ad3e0}80%{clip-path:none;transform:none;text-shadow:none}}
+@keyframes flick{0%,100%{opacity:1}8%{opacity:.4}10%{opacity:1}52%{opacity:.85}54%{opacity:1}}
+</style>
+
+<!-- ============ 01 HERO ============ -->
+<style>
+.hero{background:#050506}
+.crt{position:absolute;inset:0;z-index:1;background:#000;-webkit-mask:radial-gradient(ellipse 62% 78% at 52% 52%,#000 42%,transparent 100%);mask:radial-gradient(ellipse 62% 78% at 52% 52%,#000 42%,transparent 100%)}
+.crt img,.crt .sl{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.crt .ch{mix-blend-mode:screen;will-change:transform}
+.crt .sl{overflow:hidden;opacity:0}
+.crt .sl img{position:absolute;inset:0}
+.crt::before{content:"";position:absolute;inset:0;z-index:4;background:repeating-linear-gradient(0deg,rgba(0,0,0,.42) 0 1px,transparent 1px 3px)}
+.crt::after{content:"";position:absolute;left:0;right:0;height:18%;z-index:5;background:linear-gradient(transparent,rgba(239,230,207,.06),transparent);animation:band 7s linear infinite}
+@keyframes band{from{top:-20%}to{top:110%}}
+.hero .vig{position:absolute;inset:0;z-index:2;background:radial-gradient(ellipse at 50% 45%,transparent 35%,rgba(5,5,6,.75) 85%),linear-gradient(90deg,rgba(5,5,6,.85),transparent 38%,transparent 70%,rgba(5,5,6,.6))}
+.hero .in{display:block}
+.hero .top{position:absolute;left:3.6cqw;right:3.6cqw;top:3cqw;display:flex;justify-content:space-between;font:500 .9cqw var(--m);letter-spacing:.24em}
+.hero .top b{color:var(--glow);font-weight:500;animation:flick 2.4s infinite}
+.hero .tc{color:rgba(239,230,207,.6)}
+.hero h1{position:absolute;left:3.2cqw;bottom:9.5cqw;font:900 21cqw/.76 var(--d);letter-spacing:.005em;text-shadow:.16cqw 0 rgba(215,38,61,.75),-.16cqw 0 rgba(58,211,224,.22)}
+.hero h1 span{display:block;font:600 2.5cqw/1 var(--d);letter-spacing:.62em;margin:1.8cqw 0 0 .5cqw;text-shadow:none;color:rgba(239,230,207,.88)}
+.hero .tag{position:absolute;right:3.6cqw;bottom:4.2cqw;text-align:right}
+.hero .tag p{font:500 3.1cqw/1.1 var(--a);direction:rtl}
+.hero .tag i{display:block;width:7cqw;height:1px;background:var(--brass);margin:1.2cqw 0 0 auto}
+.hero .scr{position:absolute;left:3.6cqw;bottom:3.4cqw;display:flex;align-items:center;gap:1cqw;font:500 .78cqw var(--m);letter-spacing:.3em;color:rgba(239,230,207,.55)}
+.hero .scr i{width:4cqw;height:1px;background:rgba(239,230,207,.25);overflow:hidden;position:relative}
+.hero .scr i::after{content:"";position:absolute;inset:0;width:40%;background:var(--glow);animation:sc 2.2s ease-in-out infinite}
+@keyframes sc{from{transform:translateX(-100%)}to{transform:translateX(260%)}}
+</style>
+<section class="slide hero" id="hero" aria-label="ADEL Portfolio 2026">
+<div class="crt" id="crt">
+<img class="ch r" src="assets/hero_r.webp" alt="" fetchpriority="high">
+<img class="ch gb" src="assets/hero_gb.webp" alt="Adel in a red hoodie and cream cap, sitting in a dim café">
+<div class="sl"><img src="assets/hero.webp" alt=""></div><div class="sl"><img src="assets/hero.webp" alt=""></div><div class="sl"><img src="assets/hero.webp" alt=""></div>
+</div>
+<div class="vig"></div>
+<div class="stage"><div class="in">
+<div class="top"><span>BRAND &amp; WEB DESIGNER — KUWAIT</span><span><b>●</b> CH-01 &nbsp; <span class="tc" id="tc">00:00:00:00</span></span></div>
+<h1>ADEL<span>PORTFOLIO 2026</span></h1>
+<div class="scr">SCROLL<i></i></div>
+<div class="tag"><p>من الفكرة… للقمة</p><i></i></div>
+</div></div>
+</section>
+
+<!-- ============ 02 ABOUT ============ -->
+<style>
+.about{--sbg:radial-gradient(ellipse 60% 70% at 28% 55%,#1d1a1b,#121214 55%,#0b0b0d)}
+.about .body{display:grid;grid-template-columns:47cqw 1fr;gap:5cqw;align-items:center}
+.tv{position:relative;width:100%;aspect-ratio:1.36;border-radius:3cqw;padding:2.2cqw;display:grid;grid-template-columns:1fr 7.4cqw;gap:1.8cqw;background:linear-gradient(165deg,#34343a 0%,#141416 22%,#070708 60%,#121214 100%);box-shadow:inset 0 .25cqw .3cqw rgba(255,255,255,.14),inset 0 -.8cqw 1.6cqw rgba(0,0,0,.85),0 3cqw 6cqw rgba(0,0,0,.7),0 0 0 1px #000}
+.tv::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(115deg,rgba(255,255,255,.09) 0 18%,transparent 34%)}
+.tv .ft{position:absolute;bottom:-1.6cqw;width:5cqw;height:1.8cqw;background:linear-gradient(#141416,#050506);clip-path:polygon(12% 0,88% 0,100% 100%,0 100%)}
+.tv .ft:first-of-type{left:12%}.tv .ft:last-of-type{right:12%}
+.scr2{position:relative;overflow:hidden;border-radius:3.4cqw/4cqw;background:radial-gradient(ellipse at 50% 45%,#2a0c10,#0c0607 70%,#050304);box-shadow:inset 0 0 3cqw rgba(0,0,0,.95),0 0 0 .45cqw #050506,0 0 0 .55cqw #2c2c31;display:grid;place-items:center}
+.scr2 .mark{width:72%;filter:drop-shadow(0 0 1.2cqw rgba(215,38,61,.6));animation:flick 5s infinite}
+.scr2::before{content:"";position:absolute;inset:0;z-index:2;background:repeating-linear-gradient(0deg,rgba(0,0,0,.45) 0 1px,transparent 1px 3px)}
+.scr2::after{content:"";position:absolute;inset:0;z-index:3;border-radius:inherit;background:radial-gradient(ellipse 90% 70% at 30% 20%,rgba(255,255,255,.08),transparent 50%)}
+.scr2 .o{position:absolute;z-index:4;font:500 .85cqw var(--m);letter-spacing:.18em;color:rgba(239,230,207,.75)}
+.scr2 .rec{left:2.2cqw;top:1.8cqw;color:var(--glow)}.scr2 .rec b{animation:blink 1.1s steps(1) infinite}
+.scr2 .ab{left:2.2cqw;bottom:1.8cqw}.scr2 .tm{right:2.2cqw;top:1.8cqw}
+@keyframes blink{50%{opacity:0}}
+.ctrl{display:flex;flex-direction:column;align-items:center;gap:1.6cqw;padding-top:.6cqw}
+.knob{width:5.4cqw;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f3d9a6,#b08d57 38%,#5b4424 80%);box-shadow:0 .4cqw .8cqw rgba(0,0,0,.7),inset 0 -.3cqw .5cqw rgba(0,0,0,.45);position:relative;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.knob::after{content:"";position:absolute;left:50%;top:8%;width:.32cqw;height:32%;margin-left:-.16cqw;border-radius:1cqw;background:#2a1f10}
+.knob.s{width:3.6cqw}
+.tv:hover .knob{transform:rotate(70deg)}.tv:hover .knob.s{transform:rotate(-120deg)}
+.grille{width:100%;flex:1;border-radius:.6cqw;background:repeating-linear-gradient(0deg,#050506 0 .35cqw,#202024 .35cqw .55cqw)}
+.ctrl .lab{font-size:.62cqw;color:rgba(176,141,87,.8)}
+.about .txt{display:flex;flex-direction:column;gap:1.6cqw}
+.about .en{font:300 1.55cqw/1.6 var(--a)}
+.about .en b{font-weight:600;color:#fff}
+.about .rule{width:6cqw;height:1px;background:var(--brass)}
+.about .arp{font:400 1.55cqw/1.85 var(--a);direction:rtl;text-align:right}
+.facts{display:grid;grid-template-columns:auto 1fr;margin-top:.6cqw;border-top:1px solid var(--line)}
+.facts dt,.facts dd{padding:.75cqw 0;border-bottom:1px solid rgba(176,141,87,.18)}
+.facts dt{font:500 .78cqw/1.9 var(--m);letter-spacing:.2em;color:var(--brass);padding-right:3cqw}
+.facts dd{font:500 1.1cqw/1.6 var(--a)}
+</style>
+<section class="slide about" id="about" aria-label="About Adel">
+<div class="stage"><div class="in">
+<div class="fh"><div class="n">About Adel</div><div class="a">نبذة</div><div class="k t">PAGE 02 / 10</div></div>
+<div class="body">
+<div class="tv rv" style="--i:1">
+<div class="scr2"><img class="mark" src="assets/adel-mark.png" alt="ADEL wordmark"><span class="o rec"><b>●</b> REC</span><span class="o tm" id="tm2">00:02:26</span><span class="o ab">ABOUT ME — 02</span></div>
+<div class="ctrl"><div class="knob"></div><div class="knob s"></div><div class="grille"></div><div class="lab">ADL-26</div></div>
+<i class="ft"></i><i class="ft"></i>
+</div>
+<div class="txt">
+<p class="en rv" style="--i:2">I'm <b>Adel Najem</b>, a designer based in Kuwait, working on visual identities, logos, packaging and digital experiences. I turn ideas into clear, distinctive design that says what a brand stands for.</p>
+<i class="rule rv" style="--i:3"></i>
+<p class="arp rv" style="--i:4">أنا عادل نجم، مصمم من الكويت، أشتغل على الهويات البصرية والشعارات والتغليف والتصاميم الرقمية. أحوّل الفكرة إلى تصميم واضح ومميز يعبّر عمّا تمثله العلامة.</p>
+<dl class="facts rv" style="--i:5"><dt>LOCATION</dt><dd>Kuwait · الكويت</dd><dt>FOCUS</dt><dd>Brand &amp; Web Design</dd><dt>EXPERIENCE</dt><dd>4+ Years</dd><dt>STUDIO</dt><dd>Founder, GLEAM Digital Design</dd></dl>
+</div>
+</div>
+</div></div>
+</section>
+
+<!-- ============ 03 DESIGN FOLIO (index) ============ -->
+<style>
+.folio{--sbg:#0b0b0d}
+.toc{display:grid;grid-template-columns:repeat(5,1fr);gap:2.4cqw;align-items:end;padding-bottom:3cqw}
+.toc a{display:flex;flex-direction:column;gap:1cqw;position:relative}
+.toc .num{font:900 12.5cqw/.78 var(--d);color:transparent;-webkit-text-stroke:max(1px,.1cqw) var(--glow);transition:color .25s,text-shadow .4s;position:relative}
+.toc a:hover .num{color:var(--glow);text-shadow:0 0 2.4cqw rgba(215,38,61,.55);animation:gl .45s steps(1) 1}
+.toc .nm{font:600 2.3cqw/.9 var(--d);letter-spacing:.03em;text-transform:uppercase;margin-top:1cqw}
+.toc .nm small{display:block;font:500 .78cqw var(--m);letter-spacing:.26em;color:var(--brass);margin-top:.6cqw}
+.toc .ds{font:400 1.05cqw/1.6 var(--a);direction:rtl;text-align:right;opacity:.75}
+.toc .ct{font:500 .72cqw var(--m);letter-spacing:.18em;opacity:.5;padding-top:.8cqw;border-top:1px solid var(--line);transition:opacity .3s,color .3s}
+.toc a:hover .ct{opacity:1;color:var(--glow)}
+.folio .body{display:grid;grid-template-rows:auto 1fr;align-items:end}
+.folio .lead{display:flex;justify-content:space-between;align-items:end}
+.folio .lead p{font:300 1.25cqw/1.6 var(--a);max-width:34cqw;opacity:.8}
+.folio .lead .ar{font:400 1.25cqw/1.8 var(--a);text-align:right;max-width:30cqw;opacity:.8}
+</style>
+<section class="slide folio scan" id="folio" aria-label="Design Folio index">
+<div class="stage"><div class="in">
+<div class="fh"><div class="n">Design Folio</div><div class="a">فهرس الأعمال</div><div class="k t">PAGE 03 / 10</div></div>
+<div class="body">
+<div class="lead rv"><p>Selected work across five disciplines, from the first mark to the live website.</p><p class="ar">مختارات من أعمالي في خمسة مجالات، من الشعار إلى الموقع.</p></div>
+<div class="toc">
+<a href="#logo" class="rv" style="--i:1"><span class="num">01</span><span class="nm">Logo<small>FOLIO</small></span><span class="ds">الشعارات والعلامات التجارية</span><span class="ct">11 MARKS</span></a>
+<a href="#branding" class="rv" style="--i:2"><span class="num">02</span><span class="nm">Branding<small>FOLIO</small></span><span class="ds">الهويات البصرية المتكاملة</span><span class="ct">01 IDENTITY</span></a>
+<a href="#packaging" class="rv" style="--i:3"><span class="num">03</span><span class="nm">Packaging<small>FOLIO</small></span><span class="ds">العبوات والتغليف</span><span class="ct">05 PROJECTS</span></a>
+<a href="#social" class="rv" style="--i:4"><span class="num">04</span><span class="nm">Social Media<small>FOLIO</small></span><span class="ds">تصاميم السوشيال ميديا والحملات</span><span class="ct">04 CAMPAIGNS</span></a>
+<a href="#web" class="rv" style="--i:5"><span class="num">05</span><span class="nm">Web<small>FOLIO</small></span><span class="ds">المواقع والواجهات الرقمية</span><span class="ct">03 SITES</span></a>
+</div>
+</div>
+</div></div>
+</section>
+
+<!-- ============ 04 LOGO FOLIO .01 ============ -->
+<style>
+.logos{display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(3,1fr);align-items:center;justify-items:center;padding:0 2cqw 1cqw}
+.lg{position:relative;display:grid;place-items:center;height:100%;width:100%;animation:float 7s ease-in-out infinite;animation-delay:calc(var(--i) * -.7s)}
+.lg img{width:var(--w);transition:transform .5s cubic-bezier(.2,.7,.2,1),filter .5s}
+.lg span{position:absolute;bottom:4%;font:500 .7cqw var(--m);letter-spacing:.24em;color:var(--brass);opacity:0;transform:translateY(.4cqw);transition:.4s}
+.lg:hover img{transform:scale(1.08);filter:drop-shadow(0 0 1.4cqw rgba(215,38,61,.65)) drop-shadow(.12cqw 0 0 rgba(215,38,61,.8)) drop-shadow(-.12cqw 0 0 rgba(58,211,224,.35))}
+.lg:hover span{opacity:1;transform:none}
+.lg.cnt{font:500 .78cqw/1.8 var(--m);letter-spacing:.2em;color:rgba(239,230,207,.5);text-align:center;animation:none}
+.lg.cnt b{display:block;font:900 4.6cqw/1 var(--d);color:transparent;-webkit-text-stroke:max(1px,.08cqw) var(--glow);letter-spacing:0}
+@keyframes float{50%{transform:translateY(-.5cqw)}}
+</style>
+<section class="slide" id="logo" aria-label="Logo Folio">
+<div class="stage"><div class="in">
+<div class="fh"><div class="n">Logo Folio<small>.01</small></div><div class="a">الشعارات والعلامات التجارية</div><div class="k">01</div></div>
+<div class="logos" id="logos"></div>
+</div></div>
+</section>
+
+<!-- ============ 05 BRANDING FOLIO .02 — VYRO ============ -->
+<style>
+.vy{--hov:#ffffff;--sbg:#030306}
+.vy .bgi{position:absolute;right:0;top:0;bottom:0;width:68%;z-index:1;object-fit:cover;object-position:50% 100%;-webkit-mask:linear-gradient(90deg,transparent,#000 38%);mask:linear-gradient(90deg,transparent,#000 38%)}
+.vy .in{grid-template-rows:auto minmax(0,1fr)}
+.vy .hero2{display:flex;flex-direction:column;justify-content:flex-end;gap:1.3cqw;max-width:38cqw;padding-bottom:1cqw}
+.vy h3{font:900 13cqw/.8 var(--d);letter-spacing:.04em}
+.vy .hero2 .ar1{font:500 1.7cqw/1.5 var(--a);direction:rtl;text-align:left}
+.vy .hero2 p{font:300 1.1cqw/1.6 var(--a);opacity:.78}
+.vy .hero2 .tags{font:500 .74cqw/1.9 var(--m);letter-spacing:.18em;opacity:.7;border-top:1px solid rgba(255,255,255,.18);padding-top:.9cqw}
+.bento{display:grid;grid-template-columns:repeat(6,1fr);grid-template-rows:auto auto;align-content:center;gap:1cqw}
+.bento .sq{grid-column:span 2;aspect-ratio:1;width:100%;object-fit:cover;border-radius:.4cqw;max-height:100%}
+.bento .top{grid-column:1/-1;display:flex;gap:1cqw;min-height:0}
+.bento .top img{height:auto;width:22cqw;flex:none;aspect-ratio:1;object-fit:cover;border-radius:.4cqw}
+.bento .top .cap{flex:1}
+.bento .cap{display:flex;flex-direction:column;justify-content:flex-end;gap:.8cqw;padding-left:1cqw}
+.bento .cap h4{font:600 2.2cqw/.95 var(--d);text-transform:uppercase}
+.bento .cap p{font:400 1cqw/1.7 var(--a);direction:rtl;text-align:right;opacity:.75}
+.bento .tile{grid-column:span 1;width:100%;aspect-ratio:1.6;object-fit:cover;border-radius:.3cqw}
+</style>
+<section class="slide vy" id="branding" aria-label="Branding Folio — VYRO">
+<img class="bgi" src="assets/vyro-hero.webp" alt="VYRO V symbol glowing in a night sky above a lone runner" loading="lazy">
+<div class="stage"><div class="in">
+<div class="fh"><div class="n">Branding Folio<small>.02</small></div><div class="a">الهويات البصرية المتكاملة</div><div class="k">02</div></div>
+<div class="hero2">
+<span class="lab rv">PROJECT 01 — IDENTITY</span>
+<h3 class="rv" style="--i:1">VYRO</h3>
+<p class="ar1 rv" style="--i:2">هوية رياضية مبنية على الحركة والسرعة</p>
+<p class="rv" style="--i:3">A performance sportswear identity: symbol, wordmark, art direction and a full system of brand applications.</p>
+<span class="tags rv" style="--i:4">LOGO · IDENTITY · APPAREL · PACKAGING · DIGITAL</span>
+</div>
+</div></div>
+</section>
+<section class="slide vy" aria-label="VYRO brand applications">
+<div class="stage"><div class="in">
+<div class="fh"><div class="n">Branding Folio<small>.02</small></div><div class="a">VYRO — تطبيقات الهوية البصرية</div><div class="k">02</div></div>
+<div class="bento">
+<div class="top">
+<img class="lift rv" style="--i:1" src="assets/vyro-logo.webp" alt="VYRO logo lockup on black" loading="lazy">
+<img class="lift rv" style="--i:2" src="assets/vyro-poster.webp" alt="VYRO Move Different campaign poster with a sprinter" loading="lazy">
+<img class="lift rv" style="--i:3" src="assets/vyro-texture.webp" alt="VYRO symbol debossed on black leather" loading="lazy">
+<div class="cap rv" style="--i:4"><span class="lab">ENGINEERED TO MOVE</span><h4>One symbol,<br>every surface</h4><p>من الشعار إلى المتجر والملابس والتطبيق، نظام بصري واحد.</p></div>
+</div>
+<img class="tile lift rv" style="--i:2" src="assets/vyro-pack.webp" alt="VYRO shopping bag and shoe box" loading="lazy">
+<img class="tile lift rv" style="--i:3" src="assets/vyro-stat.webp" alt="VYRO stationery" loading="lazy">
+<img class="tile lift rv" style="--i:4" src="assets/vyro-store.webp" alt="VYRO storefront" loading="lazy">
+<img class="tile lift rv" style="--i:5" src="assets/vyro-apparel.webp" alt="VYRO apparel" loading="lazy">
+<img class="tile lift rv" style="--i:6" src="assets/vyro-digital.webp" alt="VYRO website and app" loading="lazy">
+<img class="tile lift rv" style="--i:7" src="assets/vyro-social.webp" alt="VYRO social posts" loading="lazy">
+</div>
+</div></div>
+</section>
+
+<!-- ============ 06 PACKAGING FOLIO .03 ============ -->
+<style>
+.pk .body{display:grid;grid-template-columns:19cqw 1fr;gap:3cqw;align-items:center}
+.trio{display:grid;grid-template-columns:1fr 1.3fr 1fr;gap:1.4cqw;align-items:center;height:100%}
+.trio img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:.4cqw;box-shadow:0 1.4cqw 3cqw rgba(0,0,0,.35)}
+.trio img.c{aspect-ratio:3/4.15}
+.pk.lt{--sline:rgba(20,18,16,.22);--acc:#8a6a3d}
+</style>
+<div id="packaging"></div>
+
+<!-- ============ 07 SOCIAL MEDIA FOLIO .04 ============ -->
+<style>
+.ph{position:relative;aspect-ratio:9/19.5;border-radius:2.6cqw;background:linear-gradient(150deg,#3a3a40,#0c0c0e 30%,#050506);padding:.55cqw;box-shadow:0 2cqw 4cqw rgba(0,0,0,.55),inset 0 0 0 .1cqw rgba(255,255,255,.12)}
+.ph .sc{position:relative;height:100%;border-radius:2.1cqw;overflow:hidden;background:#000}
+.ph .sc::before{content:"";position:absolute;z-index:4;left:50%;top:.7cqw;width:28%;height:1.3cqw;margin-left:-14%;border-radius:1cqw;background:#000}
+.ph .sc>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.igh{position:relative;z-index:2;background:#0c1014;color:#fff;padding:3cqw 1cqw .8cqw;display:flex;flex-direction:column;gap:.7cqw;font:600 .86cqw var(--a)}
+.igh .tb{display:flex;justify-content:space-around;opacity:.75;font:400 .7cqw var(--m);border-bottom:1px solid rgba(255,255,255,.15);padding-bottom:.4cqw}
+.igh .tb i{border-bottom:1px solid #fff;padding:0 .8cqw .4cqw;margin-bottom:-.45cqw;font-style:normal}
+.ph.grid .sc{display:flex;flex-direction:column}
+.ph.grid .sc>img{position:relative;height:auto;flex:1;min-height:0;object-fit:cover;object-position:top}
+.ph.grid:hover .sc>img{object-position:bottom;transition:object-position 4s ease-in-out}
+.ph.grid .sc>img{transition:object-position 1.2s}
+.story .bars2{position:absolute;z-index:3;left:.8cqw;right:.8cqw;top:2.6cqw;display:flex;gap:.3cqw}
+.story .bars2 i{flex:1;height:.18cqw;border-radius:1cqw;background:rgba(255,255,255,.4)}
+.story .bars2 i:first-child{background:#fff}
+.story .who{position:absolute;z-index:3;left:.9cqw;top:3.2cqw;display:flex;align-items:center;gap:.5cqw;font:600 .78cqw var(--a);color:#fff;text-shadow:0 0 .4cqw rgba(0,0,0,.6)}
+.story .who b{width:1.6cqw;aspect-ratio:1;border-radius:50%;background:var(--av,#b08d57);box-shadow:0 0 0 .12cqw #fff}
+.story .sc>img.fill{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:blur(1.2cqw) brightness(.55);transform:scale(1.2)}
+.story .sc>img.mid{position:absolute;inset:auto 0;top:50%;height:auto;transform:translateY(-50%);width:100%}
+.post{background:#fff;color:#111;border-radius:.6cqw;overflow:hidden;box-shadow:0 2cqw 4cqw rgba(0,0,0,.45)}
+.post .ph2{display:flex;align-items:center;gap:.6cqw;padding:.7cqw .8cqw;font:600 .8cqw var(--a)}
+.post .ph2 b{width:1.6cqw;aspect-ratio:1;border-radius:50%;background:var(--av,#6b7a4b)}
+.post img{width:100%}
+.post .pf{display:flex;gap:.8cqw;padding:.7cqw .8cqw;opacity:.85}
+.post .pf svg{width:1.2cqw;height:1.2cqw;fill:none;stroke:#111;stroke-width:2}
+.sm .body{display:grid;grid-template-columns:19cqw 1fr;gap:3cqw;align-items:center;height:100%}
+.sm .wall{position:relative;height:100%;display:flex;align-items:center;justify-content:center;gap:2.4cqw}
+.sm .ph{height:38cqw}
+</style>
+<div id="social"></div>
+
+<!-- ============ 08 WEB FOLIO .05 ============ -->
+<style>
+.br{border-radius:.7cqw;overflow:hidden;background:#1a1a1d;box-shadow:0 2.4cqw 5cqw rgba(0,0,0,.4),0 0 0 1px rgba(0,0,0,.25)}
+.br .bar{display:flex;align-items:center;gap:.45cqw;padding:.6cqw .9cqw;background:#232327}
+.br .bar i{width:.65cqw;aspect-ratio:1;border-radius:50%;background:#4a4a50}
+.br .bar i:first-child{background:#e2574c}.br .bar i:nth-child(2){background:#e3b341}.br .bar i:nth-child(3){background:#53b35a}
+.br .bar span{margin-left:1.4cqw;flex:1;max-width:22cqw;padding:.25cqw 1cqw;border-radius:1cqw;background:#151517;font:400 .7cqw var(--m);color:#a9a9ae;letter-spacing:.06em}
+.br img{width:100%}
+.wb .body{display:grid;grid-template-columns:19cqw 1fr;gap:3cqw;align-items:center;height:100%}
+.wb .dev{position:relative;height:100%;display:flex;align-items:center}
+.wb .dev .br{width:52cqw}
+.wb .dev .ph{position:absolute;right:0;bottom:1cqw;height:30cqw}
+.ph.long .sc>img{position:relative;height:auto;object-fit:initial;transition:transform 7s cubic-bezier(.45,0,.3,1)}
+.ph.long:hover .sc>img,.ph.long.auto .sc>img{transform:translateY(calc(-100% + var(--scr,36cqw)))}
+.wb .duo{display:flex;justify-content:center;align-items:center;gap:3cqw;height:100%}
+.wb .duo .ph{height:36cqw}
+.wb .hint{position:absolute;bottom:-.6cqw;left:50%;transform:translateX(-50%);font:500 .68cqw var(--m);letter-spacing:.2em;opacity:.55;white-space:nowrap}
+.wb.lt{--sline:rgba(20,18,16,.2);--acc:#9b2a1f}
+</style>
+<div id="web"></div>
+
+<!-- ============ 09 EXPERIENCE ============ -->
+<style>
+.xp{--sbg:radial-gradient(ellipse 70% 80% at 20% 60%,#1a1214,#0b0b0d 60%)}
+.xp .body{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr auto;gap:2cqw 5cqw}
+.yrs{display:flex;flex-direction:column;justify-content:center}
+.yrs b{font:900 25cqw/.74 var(--d);color:transparent;-webkit-text-stroke:max(1px,.12cqw) var(--glow);letter-spacing:-.01em;transition:color .4s,text-shadow .4s}
+.yrs:hover b{color:var(--glow);text-shadow:0 0 3cqw rgba(215,38,61,.45);animation:gl .45s steps(1) 1}
+.yrs span{font:500 .9cqw var(--m);letter-spacing:.3em;margin-top:1.4cqw}
+.yrs .ar{font:400 1.3cqw var(--a);opacity:.7;margin-top:.4cqw;text-align:left}
+.role{align-self:center;display:flex;flex-direction:column;gap:1.1cqw;padding:2.4cqw;border:1px solid var(--line);background:linear-gradient(160deg,rgba(176,141,87,.07),transparent 60%);position:relative}
+.role::before,.role::after{content:"";position:absolute;width:.8cqw;height:.8cqw;border:1px solid var(--brass);border-radius:50%;background:#0d0c0d}
+.role::before{left:-.45cqw;top:-.45cqw}.role::after{right:-.45cqw;bottom:-.45cqw}
+.role .now{font:500 .8cqw var(--m);letter-spacing:.24em;color:var(--brass)}
+.role .now b{color:var(--glow);animation:blink 1.4s steps(1) infinite;font-weight:500}
+.role h3{font:900 5.6cqw/.82 var(--d);letter-spacing:.02em}
+.role h4{font:600 1.9cqw/1 var(--d);letter-spacing:.06em;text-transform:uppercase;color:var(--brass)}
+.role .ar{font:400 1.3cqw/1.8 var(--a);text-align:right}
+.role p{font:300 1.05cqw/1.6 var(--a);opacity:.78}
+.disc{display:flex;flex-wrap:wrap;gap:.6cqw;font:500 .72cqw var(--m);letter-spacing:.16em}
+.disc i{font-style:normal;padding:.35cqw .8cqw;border:1px solid rgba(239,230,207,.2);border-radius:2cqw}
+.tools{grid-column:1/-1;display:flex;align-items:center;gap:2.4cqw;border-top:1px solid var(--line);padding-top:1.6cqw}
+.tools .lab{flex:none}
+.tools ul{display:flex;flex-wrap:wrap;gap:.4cqw 2.4cqw;list-style:none;padding:0}
+.tools li{font:600 2.1cqw/1 var(--d);letter-spacing:.05em;text-transform:uppercase;display:flex;align-items:center;gap:2.4cqw;transition:color .3s}
+.tools li:hover{color:var(--glow)}
+.tools li+li::before{content:"";width:.4cqw;height:.4cqw;border-radius:50%;background:var(--brass);margin-left:-2.4cqw;margin-right:0;position:relative;left:-1.2cqw}
+</style>
+<section class="slide xp" id="experience" aria-label="Experience">
+<div class="stage"><div class="in">
+<div class="fh"><div class="n">Experience</div><div class="a">الخبرة</div><div class="k">06</div></div>
+<div class="body">
+<div class="yrs rv"><b>4+</b><span>YEARS OF EXPERIENCE</span><span class="ar">سنوات من الخبرة</span></div>
+<div class="role rv" style="--i:2">
+<span class="now"><b>●</b> PRESENT · KUWAIT</span>
+<h3>FOUNDER</h3>
+<h4>GLEAM Digital Design</h4>
+<p class="ar">أدير استوديو متخصص بالهويات البصرية والمواقع الرقمية، من الفكرة إلى التنفيذ.</p>
+<p>I run a studio focused on visual identities and digital products, from the first idea to launch.</p>
+<div class="disc"><i>LOGO</i><i>BRANDING</i><i>PACKAGING</i><i>SOCIAL MEDIA</i><i>WEB</i></div>
+</div>
+<div class="tools rv" style="--i:3"><span class="lab">TOOLS</span><ul><li>Photoshop</li><li>Illustrator</li><li>Figma</li><li>Shopify</li><li>Vercel</li><li>Supabase</li></ul></div>
+</div>
+</div></div>
+</section>
+
+<!-- ============ 10 THE END ============ -->
+<style>
+.end{--sbg:#060607}
+.end .in{grid-template-rows:auto minmax(0,1fr) auto}
+.end .mid{display:grid;grid-template-columns:1fr auto;align-items:center;gap:4cqw}
+.end h2{font:900 27cqw/.74 var(--d);letter-spacing:.005em;text-shadow:.18cqw 0 rgba(215,38,61,.7),-.18cqw 0 rgba(58,211,224,.18)}
+.end .sub{display:flex;justify-content:space-between;align-items:end;margin-top:2.2cqw}
+.end .sub p{font:500 2.6cqw/1.1 var(--a);direction:rtl}
+.end .sub span{font:500 .9cqw var(--m);letter-spacing:.3em;color:var(--brass)}
+.end .reserve{min-height:2cqw}
+.mini{width:19cqw;aspect-ratio:1.3;border-radius:1.6cqw;padding:1.1cqw;display:grid;grid-template-columns:1fr 3cqw;gap:1cqw;background:linear-gradient(165deg,#2e2e33,#101012 30%,#060607);box-shadow:inset 0 .15cqw .2cqw rgba(255,255,255,.12),0 2cqw 4cqw rgba(0,0,0,.7)}
+.mini .s{border-radius:1.6cqw/2cqw;background:radial-gradient(ellipse at 40% 35%,#1b1b1e,#08080a 70%);box-shadow:inset 0 0 1.6cqw #000,0 0 0 .25cqw #050506,0 0 0 .3cqw #2a2a2e;display:grid;place-items:center;font:500 .7cqw var(--m);letter-spacing:.24em;color:rgba(239,230,207,.38);position:relative;overflow:hidden}
+.mini .s::after{content:"";position:absolute;left:10%;right:10%;top:50%;height:1px;background:rgba(239,230,207,.35);box-shadow:0 0 .8cqw rgba(239,230,207,.6);animation:off 4s ease-in-out infinite}
+@keyframes off{0%,70%{transform:scaleX(0);opacity:0}75%{transform:scaleX(1);opacity:1}85%,100%{transform:scaleX(0);opacity:0}}
+.mini .k2{display:flex;flex-direction:column;gap:.8cqw;align-items:center}
+.mini .k2 i{width:2.4cqw;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f3d9a6,#b08d57 40%,#5b4424 85%)}
+.mini .k2 i+i{width:1.6cqw}
+.end .foot{display:flex;justify-content:space-between;font:500 .72cqw var(--m);letter-spacing:.22em;color:rgba(239,230,207,.45);border-top:1px solid var(--line);padding-top:1.1cqw}
+</style>
+<section class="slide end scan" id="end" aria-label="The End">
+<div class="stage"><div class="in">
+<div class="fh"><div class="n">The End</div><div class="a">نهاية البث</div><div class="k t">PAGE 10 / 10</div></div>
+<div class="mid">
+<div class="rv"><h2>ADEL</h2><div class="sub"><span>KUWAIT — 2026</span><p>من الفكرة… للقمة</p></div><div class="reserve"></div></div>
+<div class="mini rv" style="--i:2" aria-label="Switched-off television"><div class="s">SIGNAL OFF</div><div class="k2"><i></i><i></i></div></div>
+</div>
+<div class="foot"><span>© 2026 ADEL NAJEM</span><span>BRAND &amp; WEB DESIGNER</span><span>END OF TRANSMISSION</span></div>
+</div></div>
+</section>
+
+<!-- ============ MOBILE: re-composed for portrait, not scaled ============ -->
+<style>
+@media (max-width:900px), (orientation:portrait) and (max-width:1100px){
+html{scroll-snap-type:none}
+.slide{min-height:0;display:block;place-items:normal;padding:56px 0 64px}
+.slide.hero{min-height:100svh;padding:0}
+.stage{width:auto;aspect-ratio:auto;margin:0 22px}
+.in{position:relative;inset:auto;padding:0;gap:28px}
+.fh{grid-template-columns:1fr auto;padding-bottom:12px}
+.fh .n{font-size:30px}.fh .n small{font-size:10px}
+.fh .a{grid-column:1/-1;grid-row:2;font-size:14px;text-align:right}
+.fh .k{font-size:58px;grid-row:1;grid-column:2}.fh .k.t{font-size:10px}
+.lab,.pi .no,.note{font-size:10px}
+.pi{gap:12px}.pi h3{font-size:46px}.pi .ar1{font-size:18px}.pi p{font-size:15px}.pi .tags{font-size:10px;padding-top:10px}
+.hero .stage{position:absolute;inset:0;margin:0}.hero .in{position:absolute;inset:0;padding:0}
+.crt img,.crt .sl{object-position:50% 40%}
+.crt{-webkit-mask:radial-gradient(ellipse 90% 60% at 50% 42%,#000 45%,transparent 100%);mask:radial-gradient(ellipse 90% 60% at 50% 42%,#000 45%,transparent 100%)}
+.hero .vig{background:linear-gradient(transparent 40%,rgba(5,5,6,.95) 78%)}
+.hero .top{left:22px;right:22px;top:26px;font-size:9px;flex-direction:column;gap:8px}
+.hero h1{left:18px;bottom:118px;font-size:34vw}.hero h1 span{font-size:4.4vw;margin-top:16px}
+.hero .tag{right:22px;bottom:40px}.hero .tag p{font-size:22px}.hero .tag i{width:60px;margin-top:10px}
+.hero .scr{left:22px;bottom:46px;font-size:9px}.hero .scr i{width:40px}
+.about .body,.xp .body,.pk .body,.sm .body,.wb .body,.end .mid{grid-template-columns:1fr;gap:30px}
+.tv{width:100%;border-radius:22px;padding:16px;grid-template-columns:1fr 54px;gap:14px}
+.scr2{border-radius:24px/30px}.scr2 .o{font-size:9px}.scr2 .rec,.scr2 .ab{left:14px}.scr2 .rec,.scr2 .tm{top:12px}.scr2 .ab{bottom:12px}.scr2 .tm{right:14px}
+.knob{width:40px}.knob.s{width:28px}.ctrl{gap:12px}.ctrl .lab{font-size:7px}.tv .ft{width:40px;height:14px;bottom:-12px}
+.about .en,.about .arp{font-size:16px}.about .rule{width:60px}
+.facts dt{font-size:10px;padding:10px 18px 10px 0}.facts dd{font-size:14px;padding:10px 0}
+.folio .lead{flex-direction:column;align-items:stretch;gap:12px}.folio .lead p,.folio .lead .ar{font-size:15px;max-width:none}
+.toc{grid-template-columns:1fr;gap:0;padding:0;margin-top:20px}
+.toc a{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto auto;column-gap:18px;row-gap:4px;padding:18px 0;border-top:1px solid var(--line)}
+.toc .num{font-size:64px;grid-row:1/4}.toc .nm{font-size:24px;margin:0}.toc .nm small{display:inline;margin-left:8px;font-size:9px}
+.toc .ds{font-size:14px;text-align:left}.toc .ct{font-size:9px;border:0;padding:0}
+.logos{grid-template-columns:repeat(2,1fr);grid-template-rows:none;gap:36px 18px;padding:12px 0}
+.lg{height:auto;min-height:90px}.lg img{width:calc(var(--w) * 2.4)}.lg span{font-size:8px;bottom:-14px}
+.lg.cnt{font-size:10px}.lg.cnt b{font-size:44px}
+.vy .bgi{position:relative;width:100%;height:62vw;-webkit-mask:linear-gradient(transparent,#000 30%);mask:linear-gradient(transparent,#000 30%);margin-bottom:-8vw}
+#branding{padding-top:0}#branding .stage{margin-top:-30px}
+.vy h3{font-size:30vw}.vy .hero2{max-width:none}.vy .hero2 .ar1{font-size:20px;text-align:right}.vy .hero2 p{font-size:15px}.vy .hero2 .tags{font-size:10px}
+.bento{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.bento .top{grid-template-columns:1fr 1fr;gap:10px}.bento .top{display:grid}.bento .top img{width:100%}.bento .top img:first-child{grid-column:1/-1}
+.bento .cap{grid-column:1/-1;padding:8px 0}.bento .cap h4{font-size:28px}.bento .cap p{font-size:15px}
+.trio{grid-template-columns:1fr 1fr;gap:10px}.trio .c{grid-column:1/-1;grid-row:1}
+.sm .wall,.wb .duo{flex-wrap:wrap;gap:18px}
+.sm .ph,.wb .duo .ph{height:auto;width:min(46%,220px)}
+.sm .wall>div{width:min(46%,220px)!important;margin:0!important}
+.ph{border-radius:22px;padding:5px}.ph .sc{border-radius:18px}.ph .sc::before{top:6px;height:12px;border-radius:8px}
+.igh{padding:24px 8px 6px;font-size:9px;gap:5px}.igh .tb{font-size:7px}
+.story .who{font-size:8px;top:24px;left:8px}.story .who b{width:14px}.story .bars2{top:18px;left:8px;right:8px}.story .bars2 i{height:2px}
+.post .ph2{font-size:9px;padding:6px}.post .ph2 b{width:14px}.post .pf svg{width:12px;height:12px}.post .pf{padding:6px;gap:8px}
+.wb .dev{flex-direction:column;gap:18px}.wb .dev .br{width:100%}.wb .dev .ph{position:relative;right:auto;bottom:auto;height:auto;width:min(52%,230px)}
+.br{border-radius:8px}.br .bar{padding:6px 8px;gap:4px}.br .bar i{width:7px}.br .bar span{font-size:8px;margin-left:10px}
+.ph.long{--scr:400px}.wb .hint{position:static;transform:none;font-size:9px;text-align:center;width:100%}
+.yrs b{font-size:42vw}.yrs span{font-size:10px;margin-top:12px}.yrs .ar{font-size:15px}
+.role{padding:22px;gap:12px}.role .now{font-size:10px}.role h3{font-size:52px}.role h4{font-size:20px}.role .ar{font-size:16px}.role p{font-size:15px}.disc{font-size:9px;gap:6px}.disc i{padding:4px 10px}
+.tools{flex-direction:column;align-items:flex-start;gap:14px;padding-top:18px}.tools li{font-size:24px}
+.end h2{font-size:42vw}.end .sub{flex-direction:column-reverse;align-items:flex-end;gap:10px}.end .sub p{font-size:24px}.end .sub span{font-size:10px}
+.mini{width:min(70%,260px);border-radius:16px;padding:10px;grid-template-columns:1fr 34px;margin:0 auto}.mini .s{font-size:9px;border-radius:16px/20px}.mini .k2 i{width:26px}.mini .k2 i+i{width:18px}
+.end .foot{flex-direction:column;gap:8px;font-size:9px}
+}
+</style>
+
+<script src="app.js"></script>
+</body>
+</html>
